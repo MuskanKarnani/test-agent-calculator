@@ -20,6 +20,8 @@
 5. Quantity immediately above the first threshold receives 15%.
 6. Quantity exactly at 100 receives 15%.
 7. Quantity exactly at 101 receives 25%.
-8. A large quantity receives 25%.
+8. Quantity exactly at 500 receives 25%.
+9. Quantity exactly at 501 receives 30%.
+10. A quantity above 501 receives 30%.
 
 Tests must verify observable behavior. They must not assert private fields or implementation details.
