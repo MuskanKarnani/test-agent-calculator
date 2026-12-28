@@ -8,6 +8,9 @@ public final class DiscountCalculator {
         if (quantity < 0) {
             throw new IllegalArgumentException("Quantity must not be negative");
         }
+        if (quantity > 500) {
+            return 0.30;
+        }
         if (quantity >= 10 && quantity <= 100) {
             return 0.15;
         }
